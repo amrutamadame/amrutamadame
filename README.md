@@ -41,7 +41,7 @@ Senior IT professional and technical project lead experience in data warehousing
     </td>
     <td>
       <img src="https://img.shields.io/badge/Oracle-007F7B?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"><br>
-      <img src="https://img.shields.io/badge/PL%2FSQL-007F7B?style=flat-square&logoColor=white" alt="Teradata"><br>
+      <img src="https://img.shields.io/badge/Teradata-007F7B?style=flat-square&logoColor=white" alt="Teradata"><br>
       <img src="https://img.shields.io/badge/MS_SQL_Server-007F7B?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MS SQL Server"><br>
       <img src="https://img.shields.io/badge/Linux-16324F?style=flat-square&logo=linux&logoColor=white" alt="Linux">
     </td>
@@ -58,7 +58,7 @@ Senior IT professional and technical project lead experience in data warehousing
 
 |                 |                                                                           |
 | :-------------- | :------------------------------------------------------------------------ |
-| **15+ years**   | IT experience across data warehousing and enterprise delivery             |
+| **15 years**    | IT experience across data warehousing and enterprise delivery             |
 | **Ab Initio**   | Graph, plan, pset, XFR/DML, Control Center, and Express IT                |
 | **Leadership**  | Requirements, technical design, mentoring, delegation, and reporting      |
 | **Domain**      | Banking, financial markets, insurance, and regulatory reporting           |
@@ -97,7 +97,7 @@ Senior IT professional and technical project lead experience in data warehousing
 | Project                                                                        | Focus                                 | Stack      |
 | :----------------------------------------------------------------------------- | :------------------------------------ | :--------- |
 | [Personal Portfolio](https://github.com/amrutamadame/personal_portfolio)       | Personal website and portfolio work   | HTML       |
-| [HYF](https://github.com/amrutamadame/hyf-foundation)                          | HackYourFuture coursework             | HTML       |
+| [HYF-Foundation](https://github.com/amrutamadame/hyf-foundation)               | HackYourFuture coursework             | HTML       |
 | [JavaScript Assignments](https://github.com/amrutamadame/javascipt_assignment) | JavaScript fundamentals and exercises | JavaScript |
 | [Web Architecture](https://github.com/amrutamadame/web_architecture)           | Web architecture concepts             | JavaScript |
 
