@@ -97,7 +97,7 @@ Senior IT professional and technical project lead experience in data warehousing
 | Project                                                                        | Focus                                 | Stack      |
 | :----------------------------------------------------------------------------- | :------------------------------------ | :--------- |
 | [Personal Portfolio](https://github.com/amrutamadame/personal_portfolio)       | Personal website and portfolio work   | HTML       |
-| [HYF](https://github.com/amrutamadame/HYF)                                     | HackYourFuture coursework             | HTML       |
+| [HYF](https://github.com/amrutamadame/hyf-foundation)                          | HackYourFuture coursework             | HTML       |
 | [JavaScript Assignments](https://github.com/amrutamadame/javascipt_assignment) | JavaScript fundamentals and exercises | JavaScript |
 | [Web Architecture](https://github.com/amrutamadame/web_architecture)           | Web architecture concepts             | JavaScript |
 
