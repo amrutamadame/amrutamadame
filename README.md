@@ -4,7 +4,7 @@
 
 # Amruta Madame
 
-**Senior Technical Project Lead | Enterprise Data &amp; Ab Initio | Web Development Trainee**
+**Senior Technical Project Lead | Enterprise Data &amp; Ab Initio | Web Development Trainee at HYF**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amruta_Madame-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amruta-madame-06005054)
 [![Email](https://img.shields.io/badge/Email-amrutamadame%40gmail.com-16324F?style=for-the-badge&logo=gmail&logoColor=D4AF37)](mailto:amrutamadame@gmail.com)
@@ -18,15 +18,12 @@
 
 ## About Me
 
-Accomplished senior IT professional and technical project lead with **15+ years of experience** across enterprise data warehousing, ETL architecture, and the Ab Initio suite.
+Senior IT professional and technical project lead with **15+ years of experience** across enterprise data warehousing, ETL architecture, and the Ab Initio suite.
 
 - Lead cross-functional teams and translate complex business requirements into scalable architectures.
 - Deliver data integration and regulatory reporting solutions for Banking and Insurance clients.
 - Combine technical design, mentoring, project delivery, and hands-on development.
-- Currently completing the **HackYourFuture Denmark Web Development course**.
-
-> [!NOTE]
-> My career journey includes a relocation and career break. I used that time for family responsibilities, reflection, and focused professional development before transitioning into web technologies.
+- Currently pursuing the **HackYourFuture Denmark Web Development course**.
 
 ## Technology Stack
 
