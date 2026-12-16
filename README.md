@@ -41,7 +41,7 @@ Senior IT professional and technical project lead experience in data warehousing
     </td>
     <td>
       <img src="https://img.shields.io/badge/Oracle-007F7B?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"><br>
-      <img src="https://img.shields.io/badge/PL%2FSQL-007F7B?style=flat-square&logoColor=white" alt="PL/SQL"><br>
+      <img src="https://img.shields.io/badge/PL%2FSQL-007F7B?style=flat-square&logoColor=white" alt="Teradata"><br>
       <img src="https://img.shields.io/badge/MS_SQL_Server-007F7B?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="MS SQL Server"><br>
       <img src="https://img.shields.io/badge/Linux-16324F?style=flat-square&logo=linux&logoColor=white" alt="Linux">
     </td>
